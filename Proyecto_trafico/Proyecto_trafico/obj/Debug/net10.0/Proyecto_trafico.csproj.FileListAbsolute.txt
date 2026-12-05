@@ -1,0 +1,15 @@
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\bin\Debug\net10.0\Proyecto_trafico.exe
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\bin\Debug\net10.0\Proyecto_trafico.deps.json
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\bin\Debug\net10.0\Proyecto_trafico.runtimeconfig.json
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\bin\Debug\net10.0\Proyecto_trafico.dll
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\bin\Debug\net10.0\Proyecto_trafico.pdb
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto_trafico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto_trafico.AssemblyInfoInputs.cache
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto_trafico.AssemblyInfo.cs
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto_trafico.csproj.CoreCompileInputs.cache
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto_trafico.dll
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\refint\Proyecto_trafico.dll
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto_trafico.pdb
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto_trafico.genruntimeconfig.cache
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\ref\Proyecto_trafico.dll
+C:\Users\Jean Pinzón\source\repos\Proyecto_trafico\Proyecto_trafico\obj\Debug\net10.0\Proyecto.B149C42C.Up2Date
